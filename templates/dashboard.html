@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <link rel="stylesheet" href="{{url_for('static',filename='css/style.css')}}">
+        <meta charset="UTF-8">
+        <title>Finance 2.0 | Dashboard</title>
+        
+    </head>
+    <body>
+        <h1>Finance 2.0 Dashboard</h1>
+        <h2>Overview</h2>
+        <div class="cards">
+            
+            <div class="card">
+                <h3>Monthly Income</h3>
+                <p>&#8377;{{ total_income }}</p>
+            </div>
+            <div class="card">
+                <h3>Monthly Expenses</h3    >
+                    <p>&#8377;{{total_expenses}}</p>
+                </div>
+                <div class="card">
+                    <h3>Total Balance</h3>
+                    <p>&#8377;{{balance}}</p>
+                </div>
+        </div>
+                <h2> Recent Transactions</h2>
+                <table class="transactions">
+                    <tr>
+                        <th>Date</th>
+                        <th>Category</th>
+                        <th>Amount</th>
+                    </tr>
+                    {% for transaction in transactions %}
+                    <tr>
+                        <td>{{transaction.date}}</td>
+                        <td>{{transaction.category}}</td>
+                        <td>&#8377;{{transaction.amount}}</td>
+                    </tr>
+                    {% endfor %}
+                    </table>
+  </body>
+</html>
