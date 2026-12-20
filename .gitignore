@@ -21,5 +21,6 @@ build/
 .vscode/
 .idea/
 
-# Logs
-*.log*.backup
+# Logs and backups
+*.log
+*.backup
