@@ -1,19 +1,25 @@
-# Python virtual environment
+# Python
 venv/
-
-# Python cache
+.venv/
 __pycache__/
 *.py[cod]
 
-# Environment variables and secrets
+# Environment variables
 .env
+.env.*
 
-# Local database files
+# SQLite
 *.db
-*.sqlite
 *.sqlite3
 
-# IDE settings
+# Frontend build files
+node_modules/
+dist/
+build/
+
+# Editors
 .vscode/
 .idea/
-venv/
+
+# Logs
+*.log*.backup
